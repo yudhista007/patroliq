@@ -20,8 +20,8 @@ build/
 *.egg-info
 
 # Data & large models (uncomment if you don't want to commit models)
-# data/
-# models/
+data/
+models/
 
 # Jupyter
 .ipynb_checkpoints
