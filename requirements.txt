@@ -1,0 +1,16 @@
+pandas
+pyarrow
+numpy
+tqdm
+scikit-learn
+mlflow
+streamlit
+geopandas
+shapely
+fastparquet
+plotly
+pydeck
+joblib
+umap-learn
+python-dotenv
+kaleido
